@@ -2,11 +2,11 @@
 
 **日本語の案内はこちら → [1779チャレンジ](README.ja.md)**
 
+**A winter holiday attempt at a world record in mathematics.** The current record is 1778. Colouring 1779 would set a new one.
+
 Colour the numbers 1 to 1779 with 7 colours so that no x + y = z (x = y allowed) has all three numbers in the same colour.
 
-1778 is known to be possible. **Whether 1779 is possible is unknown.**
-
-It is an open problem about **Schur numbers**: S(7) ≥ 1778 is known.
+This is an open problem about **Schur numbers**. A colouring of 1..1778 was found in 2026, so S(7) ≥ 1778. **Whether 1779 is possible is unknown.**
 
 This is a personal, just-for-fun winter holiday project to try together with your **Muse** (Meta's AI agent). It is not affiliated with Meta or with the bulletin board. There is no prize.
 
