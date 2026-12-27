@@ -91,7 +91,8 @@ Museの下書きを読み、よければ投稿を許可してください。形�
 | ファイル | 中身 |
 |---|---|
 | [これまでの記録](RESULTS.ja.md) | 試した方法と結果。効かなかったものも含む |
-| [materials/near_miss_1779.txt](materials/near_miss_1779.txt) | 違反があと2組残っている1779の塗り方 |
+| [materials/near_miss_1779.txt](materials/near_miss_1779.txt) | 違反があと2組残っている1779の塗り方。違反は537のまわり |
+| [materials/near_miss_1779_b.txt](materials/near_miss_1779_b.txt) | 同じく、あと2組残っている別の塗り方。違反は6、12、18 |
 | [materials/bases/](materials/bases/) | 1から536〜545までを6色で塗ったもの、62個（元の塗り方をSATソルバーで作り変えたもの） |
 | [challenge.py](challenge.py) | 見本のプログラム。使わなくてもかまいません |
 

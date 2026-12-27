@@ -33,7 +33,8 @@ Building methods with an AI uses more of your AI quota than usual, and computing
 | File | Contents |
 |---|---|
 | [RESULTS.ja.md](RESULTS.ja.md) | What has been tried, including failures (Japanese) |
-| [materials/near_miss_1779.txt](materials/near_miss_1779.txt) | A colouring of 1..1779 with 2 violations left |
+| [materials/near_miss_1779.txt](materials/near_miss_1779.txt) | A colouring of 1..1779 with 2 violations left, both involving 537 |
+| [materials/near_miss_1779_b.txt](materials/near_miss_1779_b.txt) | A different one, also with 2 violations left: 6+6=12 and 6+12=18 |
 | [materials/bases/](materials/bases/) | 62 six-colourings of 1..536 to 1..545, varied from known ones with a SAT solver |
 | [challenge.py](challenge.py) | Optional sample program (tested on macOS only) |
 
