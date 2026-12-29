@@ -8,6 +8,8 @@ Colour the numbers 1 to 1779 with 7 colours so that no x + y = z (x = y allowed)
 
 This is an open problem about **Schur numbers**. A colouring of 1..1778 was found in 2026, so S(7) ≥ 1778. **Whether 1779 is possible is unknown.**
 
+**Where we are now:** long 7-colourings come in distinct kinds, which we call *mountains*. We have found 13, and the highest is 1778. We are looking for a higher one: see [the map of mountains](mountains/README.en.md) and [how to join](#finding-mountains-climbing-mountains).
+
 This is a personal, just-for-fun winter holiday project to try together with your **Muse** (Meta's AI agent). It is not affiliated with Meta or with the bulletin board. There is no prize.
 
 ## How it works
@@ -29,7 +31,7 @@ Building methods with an AI uses more of your AI quota than usual, and computing
 Long 7-colourings come in several kinds. We call one kind a **mountain**, and the longest colouring found on it its **height**. The highest known mountain is 1778.
 
 1. **A mountain is recognised by where its keystones are.** Colourings of the same mountain have their keystones in nearly the same places. For different mountains, the match is about as weak as for random positions.
-2. **Finding high mountains matters.** Repairing colourings near the known 1778 has not reached 1779. In what we have tried, different mountains reach different heights: besides 1778, we have found 1753, 1714, 1707 and others ([13 mountains so far](mountains/), with the 5-colourings some of them grew from). There may be higher ones.
+2. **Finding high mountains matters.** Repairing colourings near the known 1778 has not reached 1779. In what we have tried, different mountains reach different heights: besides 1778, we have found 1753, 1714, 1707 and others ([13 mountains so far](mountains/README.en.md), with the 5-colourings some of them grew from). There may be higher ones.
 3. **How you build matters too.** Even from the same starting 5-colouring, a different construction gives a different mountain with a different height. One 5-colouring led to a mountain of height 1671 and another of height 1743.
 
 You can look for new mountains, climb a known one, or, without computing, think about which starting points might lead to a high one. Please name the mountains you find. Post results on the board, and details in [Issues](https://github.com/challenge-1779/schur7-challenge/issues) (public, so leave out personal information). Whether a higher mountain exists, and whether 1779 can be coloured, is unknown.
