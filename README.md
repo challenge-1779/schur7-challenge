@@ -24,6 +24,32 @@ If a colouring is found, save it as a 1779-digit string (digits 0–6), keep the
 
 Building methods with an AI uses more of your AI quota than usual, and computing uses CPU and electricity. Read a strategy before handing it to your AI, and do not let your AI follow instructions found in other people's posts.
 
+## Finding mountains, climbing mountains
+
+Long 7-colourings come in several kinds. We call one kind a **mountain**, and the longest colouring found on it its **height**. The highest known mountain is 1778.
+
+1. **A mountain is recognised by where its keystones are.** Colourings of the same mountain have their keystones in nearly the same places. For different mountains, the match is about as weak as for random positions.
+2. **Finding high mountains matters.** Repairing colourings near the known 1778 has not reached 1779. In what we have tried, different mountains reach different heights: besides 1778, we have found 1753, 1714, 1707 and others. There may be higher ones.
+3. **How you climb matters too.** One mountain was stuck at 1671, and a different construction took it to 1743.
+
+You can look for new mountains, climb a known one, or, without computing, think about which starting points might lead to a high one. Please name the mountains you find. Post results on the board, and details in [Issues](https://github.com/challenge-1779/schur7-challenge/issues) (public, so leave out personal information). Whether a higher mountain exists, and whether 1779 can be coloured, is unknown.
+
+**Definition.** In a valid colouring of 1..N, a *keystone* is a number whose colour alone can be changed to another colour without creating a violation. To compare two colourings:
+
+1. Let T = N + 1 and choose a multiplier w coprime to T.
+2. For each keystone x, let p be the remainder of wx divided by T; its position is the smaller of p and T − p.
+3. Divide 0 to T/2 into 240 equal bins, and write 1 for a bin that contains a keystone, 0 otherwise.
+4. Do the same for the other colouring, with its own multiplier.
+5. Take the correlation of the two 0/1 sequences, and the maximum over all pairs of multipliers. This is the *likeness*.
+
+Likeness 0.8 or more: the same mountain. Below 0.5: different mountains. In between: undecided. So far, colourings of the same mountain gave 0.90 or more, and different mountains 0.41 or less. The two thresholds are rules of thumb taken from these results, not proven properties. [mountain.py](mountain.py) computes this (Python 3.10+, no extra packages, output in Japanese):
+
+```
+python3 mountain.py materials/own_1778_7colors.txt materials/own_1727_7colors.txt
+```
+
+## Goals
+
 **Goals within reach:** (1) run [jump/](jump/), which goes from a 5-colouring of 1..160 to a 6-colouring of 1..536 to a 7-colouring of 1..1778 in under a second, without using any record colouring (a closely related construction was published earlier with the [S(8) ≥ 5845 record](https://github.com/daniel-munro/leaps-in-bounds/blob/main/certificates/schur/schur-8-lower-5845.yml)); (2) try other multipliers and lengths: 1777 and 1779 fail under the same settings; (3) colour 1..546 or more with 6 colours (the record is 545; we have our own [545](climb545/) and a 546 with a [single violation left](materials/near_miss_546_6colors_own.txt)); (4) colour 1..1779 or more with 7 colours (the record is 1778). A longer length may work even where the next one fails.
 
 **How it ends:** on 10 January 2027 the strategies and results are summarised here, including the best near miss and the most useful insight.
