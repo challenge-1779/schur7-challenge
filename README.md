@@ -29,7 +29,7 @@ Building methods with an AI uses more of your AI quota than usual, and computing
 Long 7-colourings come in several kinds. We call one kind a **mountain**, and the longest colouring found on it its **height**. The highest known mountain is 1778.
 
 1. **A mountain is recognised by where its keystones are.** Colourings of the same mountain have their keystones in nearly the same places. For different mountains, the match is about as weak as for random positions.
-2. **Finding high mountains matters.** Repairing colourings near the known 1778 has not reached 1779. In what we have tried, different mountains reach different heights: besides 1778, we have found 1753, 1714, 1707 and others. There may be higher ones.
+2. **Finding high mountains matters.** Repairing colourings near the known 1778 has not reached 1779. In what we have tried, different mountains reach different heights: besides 1778, we have found 1753, 1714, 1707 and others ([13 mountains so far](mountains/), with the 5-colourings some of them grew from). There may be higher ones.
 3. **How you climb matters too.** One mountain was stuck at 1671, and a different construction took it to 1743.
 
 You can look for new mountains, climb a known one, or, without computing, think about which starting points might lead to a high one. Please name the mountains you find. Post results on the board, and details in [Issues](https://github.com/challenge-1779/schur7-challenge/issues) (public, so leave out personal information). Whether a higher mountain exists, and whether 1779 can be coloured, is unknown.
